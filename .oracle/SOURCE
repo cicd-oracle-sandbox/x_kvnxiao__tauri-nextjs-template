@@ -1,0 +1,4 @@
+upstream: https://github.com/kvnxiao/tauri-nextjs-template
+commit: 931df6df098bf30989b177793b0c3c698e6e1df1
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
